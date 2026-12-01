@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verified Certificate - SAKSHAM SHARMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f6f8fa;
+      color: #1f2937;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 16px 64px;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 540px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    /* Top Verification Card */
+    .verification-card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      border: 1px solid #eef0f4;
+    }
+
+    .verified-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #0e8a42;
+      font-weight: 600;
+      font-size: 16px;
+      margin-bottom: 14px;
+    }
+
+    .verified-badge svg {
+      width: 18px;
+      height: 18px;
+      stroke-width: 2.8;
+    }
+
+    .recipient-name {
+      font-size: 28px;
+      font-weight: 700;
+      color: #16213e;
+      letter-spacing: 0.4px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+
+    .meta-table {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      row-gap: 14px;
+      column-gap: 12px;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .meta-label {
+      color: #6b7280;
+      font-weight: 400;
+    }
+
+    .meta-value {
+      color: #1f2937;
+      font-weight: 600;
+    }
+
+    .issuer-footer {
+      text-align: center;
+      color: #6b7280;
+      font-size: 14.5px;
+      padding-top: 4px;
+    }
+
+    /* Certificate Image Wrapper */
+    .certificate-wrapper {
+      width: 100%;
+      background-color: #ffffff;
+      border-radius: 4px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .certificate-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    @media (max-width: 480px) {
+      .verification-card {
+        padding: 24px 20px 20px;
+      }
+      .recipient-name {
+        font-size: 24px;
+      }
+      .meta-table {
+        grid-template-columns: 105px 1fr;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <!-- Verification Details Card -->
+    <section class="verification-card">
+      <div class="verified-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span>Verified certificate</span>
+      </div>
+
+      <h1 class="recipient-name">SAKSHAM SHARMA</h1>
+
+      <div class="meta-table">
+        <div class="meta-label">Certificate</div>
+        <div class="meta-value">Applied AI Fluency</div>
+
+        <div class="meta-label">Issued on</div>
+        <div class="meta-value">November 24, 2026</div>
+      </div>
+
+      <div class="issuer-footer">
+        Issued by CodeYogi.
+      </div>
+    </section>
+
+    <!-- Certificate Image Section -->
+    <section class="certificate-wrapper">
+      <img src="SAKSHAMSHARMA.png" alt="Certificate of AI Fluency - SAKSHAM SHARMA" />
+ </section>
+  </main>
+
+</body>
+</html>
